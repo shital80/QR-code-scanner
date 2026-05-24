@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QR Code Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>QR Code Scanner</h1>
+
+        <div id="reader"></div>
+
+        <div class="result">
+            <h3>Scanned Result:</h3>
+            <p id="result">No result</p>
+            <button id="openLink" style="display:none;">Open Link</button>
+        </div>
+    </div>
+
+    <!-- QR Library -->
+    <script src="https://unpkg.com/html5-qrcode"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
